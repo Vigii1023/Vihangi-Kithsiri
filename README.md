@@ -19,10 +19,10 @@ Quantitative Research.
 - Data Visualization
 
 ### Academic Projects
--Allocation of Bus Services Across Routes Under Demand and Capacity Constraints in Sri Lanka
--Modeling and Forecasting Sri Lanka's Apparel Export Revenue 
--Impact of Vehicle Attributes on the Resale Prices of Used Toyota Corolla Cars  
--The Effect of Technological Facilities on Students’ Satisfaction: A Study Based on the Faculty of Science, University of Ruhuna, Sri Lanka                                                                                                                                                                                 
+- Allocation of Bus Services Across Routes Under Demand and Capacity Constraints in Sri Lanka
+- Modeling and Forecasting Sri Lanka's Apparel Export Revenue 
+- Impact of Vehicle Attributes on the Resale Prices of Used Toyota Corolla Cars  
+- The Effect of Technological Facilities on Students’ Satisfaction: A Study Based on the Faculty of Science, University of Ruhuna, Sri Lanka                                                                                                                                                                                 
 ### Currently Learning
 - Python for Data Science
 - Power BI
